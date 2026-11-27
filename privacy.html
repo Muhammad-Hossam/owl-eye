@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Owl Eye – Privacy Policy</title>
+<meta name="description" content="Owl Eye privacy policy">
+<link rel="icon" href="logo.png">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1f1f1f;--muted:#5c5c5c;--line:#e2e2e2;--accent:#c5221f}
+@media (prefers-color-scheme:dark){:root{--bg:#161616;--fg:#ececec;--muted:#b4b4b4;--line:#333}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 20px 64px}a{color:inherit}
+header{display:flex;align-items:center;gap:12px;margin-bottom:24px}header img{width:48px;height:48px;border-radius:10px}
+h1{font-size:28px;margin:0}h2{font-size:19px;margin:28px 0 8px}p,li{color:var(--fg)}.muted{color:var(--muted)}
+ul{padding-inline-start:22px}code{font-size:.92em}
+.cta{display:inline-block;margin-top:8px;padding:10px 16px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:14px}
+</style>
+</head>
+<body><main>
+<header><img src="logo.png" alt=""><h1>Owl Eye</h1></header>
+<h2 style='margin-top:0'>Owl Eye – Privacy Policy</h2>
+<p>Last updated: 2026-11-27</p>
+<p>Owl Eye ("the extension") is a Microsoft Edge extension that records your screen or takes annotated screenshots and saves them to your own Google Drive. It has one purpose: <strong>capture your screen as a video or an annotated screenshot and give you a Google Drive link to it.</strong> The developer runs no server and never receives your data.</p>
+<h2>What the extension collects</h2>
+<ul>
+<li><strong>Screen, window or tab video.</strong> Captured only after you press Start and pick what to share in the browser's own picker, and only until you press Stop or "Stop sharing".</li>
+<li><strong>Microphone audio.</strong> Only if you turn the Microphone toggle on, and only while recording.</li>
+<li><strong>Tab or system audio.</strong> Only if you turn the audio toggle on and the browser's picker offers it, and only while recording.</li>
+<li><strong>Screenshots.</strong> Taken only when you press a Screenshot button: the visible part of the current tab, an area you select on it, the full scrolling page, or a screen or window you pick. Owl Eye can read a page only at that moment and only on the tab where you clicked Owl Eye (the browser's <code>activeTab</code> permission); it never reads pages in the background. Blurred areas are permanently pixelated in the saved image.</li>
+<li><strong>Your Google account email address.</strong> Shown in the popup so you know which account is signed in.</li>
+<li><strong>A Google access token.</strong> Used to talk to Google Drive for you. It is kept in the browser's session storage and is cleared when it expires, when you close the browser, or when you sign out.</li>
+</ul>
+<h2>Why</h2>
+<p>All of the above is used only for the single purpose of recording your screen and saving the video to your Google Drive. Nothing is used for advertising, profiling or any other purpose.</p>
+<h2>Where your data goes</h2>
+<ul>
+<li>Videos and screenshots go <strong>only to your own Google Drive</strong>, into a folder named "Owl Eye" (screenshots in its "Screenshots" subfolder; you can rename the folder in Settings), sent directly from your browser to Google's API over HTTPS. Copy and Download keep a screenshot on your computer instead.</li>
+<li><strong>By default, each new video and screenshot is set to "Anyone with the link can view" right after upload</strong>, so the link you get works for whoever you send it to. Turn off "Share automatically after upload" in Owl Eye's Settings to keep new uploads private (only you) until you press Share. You can Unshare any item at any time.</li>
+<li>When you share manually, Owl Eye sets the sharing you choose in Google Drive: anyone with the link, the specific email addresses you type (Google emails them), or your Google Workspace organisation.</li>
+<li>Your settings (quality, microphone, folder name and similar) are stored in the browser's extension sync storage, which your browser may sync to your other devices if you use browser sync.</li>
+<li>While a recording is in progress or waiting to upload, the video is stored temporarily in the browser's local storage (IndexedDB) on your computer. It is deleted after a successful upload or when you discard it.</li>
+<li>Your email, the Drive folder id and a list of your last 20 recordings (name, Drive file id, link, size, length, shared status) are stored in the browser's local extension storage on your computer.</li>
+<li>No analytics, no tracking, no ads, no third parties. The developer has no server and cannot see your videos, your email or your token.</li>
+</ul>
+<h2>Google API Services User Data Policy</h2>
+<p>Owl Eye's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Owl Eye asks only for the <code>drive.file</code> scope (access to files the extension itself creates), plus <code>openid</code> and <code>email</code> to show which account is signed in. Google user data is not transferred to anyone, not used for advertising, and not read by humans.</p>
+<h2>Your controls</h2>
+<ul>
+<li><strong>Sign out</strong> in the popup: revokes the access token at Google and clears the extension's stored email, folder id and recent list.</li>
+<li><strong>Revoke access</strong> at any time at <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>.</li>
+<li><strong>Unshare</strong> a video or screenshot to remove "Anyone with the link" access.</li>
+<li><strong>Delete</strong> videos and screenshots in Google Drive like any other file.</li>
+<li><strong>Uninstall</strong> the extension to remove all of its local data.</li>
+</ul>
+<h2>Retention</h2>
+<p>Videos stay in your Google Drive until you delete them. Local video data is kept only until it is uploaded or discarded. The access token lasts until it expires (about one hour), the browser closes, or you sign out. The email, folder id and recent list stay until you sign out or uninstall.</p>
+<h2>Children</h2>
+<p>Owl Eye is not aimed at children under 13 and does not knowingly collect data from them.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be published at the same address with a new "Last updated" date.</p>
+<h2>Contact</h2>
+<p>Questions about this policy or your data: <a href="mailto:mohamedhossam.qc@gmail.com">mohamedhossam.qc@gmail.com</a></p>
+<footer class="muted"><a href="index.html">Home</a> · <a href="privacy.html">Privacy policy</a> · Contact: <a href="mailto:mohamedhossam.qc@gmail.com">mohamedhossam.qc@gmail.com</a></footer>
+</main></body>
+</html>
