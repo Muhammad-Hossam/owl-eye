@@ -21,7 +21,7 @@ footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-si
 <body><main>
 <header><img src="logo.png" alt=""><h1>Owl Eye</h1></header>
 <h2 style='margin-top:0'>Owl Eye – Privacy Policy</h2>
-<p>Last updated: 2026-11-27</p>
+<p>Last updated: 2026-12-07</p>
 <p>Owl Eye ("the extension") is a Microsoft Edge extension that records your screen or takes annotated screenshots and saves them to your own Google Drive. It has one purpose: <strong>capture your screen as a video or an annotated screenshot and give you a Google Drive link to it.</strong> The developer runs no server and never receives your data.</p>
 <h2>What the extension collects</h2>
 <ul>
@@ -29,6 +29,8 @@ footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-si
 <li><strong>Microphone audio.</strong> Only if you turn the Microphone toggle on, and only while recording.</li>
 <li><strong>Tab or system audio.</strong> Only if you turn the audio toggle on and the browser's picker offers it, and only while recording.</li>
 <li><strong>Screenshots.</strong> Taken only when you press a Screenshot button: the visible part of the current tab, an area you select on it, the full scrolling page, or a screen or window you pick. Owl Eye can read a page only at that moment and only on the tab where you clicked Owl Eye (the browser's <code>activeTab</code> permission); it never reads pages in the background. Blurred areas are permanently pixelated in the saved image.</li>
+<li><strong>Meeting transcription (optional, off by default).</strong> Only if you add your own speech-to-text API key in Settings and turn on Transcribe: while recording, the speech in the microphone and tab/system audio is turned into text. Only the parts where someone is speaking are sent; silence is not.</li>
+<li><strong>API keys you enter</strong> for transcription (Groq, OpenAI, ElevenLabs, Anthropic). Stored only in the browser's local extension storage on your computer, never synced, never sent anywhere except to the service the key belongs to.</li>
 <li><strong>Your Google account email address.</strong> Shown in the popup so you know which account is signed in.</li>
 <li><strong>A Google access token.</strong> Used to talk to Google Drive for you. It is kept in the browser's session storage and is cleared when it expires, when you close the browser, or when you sign out.</li>
 </ul>
@@ -42,7 +44,8 @@ footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-si
 <li>Your settings (quality, microphone, folder name and similar) are stored in the browser's extension sync storage, which your browser may sync to your other devices if you use browser sync.</li>
 <li>While a recording is in progress or waiting to upload, the video is stored temporarily in the browser's local storage (IndexedDB) on your computer. It is deleted after a successful upload or when you discard it.</li>
 <li>Your email, the Drive folder id and a list of your last 20 recordings (name, Drive file id, link, size, length, shared status) are stored in the browser's local extension storage on your computer.</li>
-<li>No analytics, no tracking, no ads, no third parties. The developer has no server and cannot see your videos, your email or your token.</li>
+<li><strong>Transcription, only if you turn it on:</strong> short pieces of the meeting's speech audio are sent directly from your browser to the speech-to-text service you chose in Settings (Groq, OpenAI or ElevenLabs), using your own API key, and the text comes back. If you also add an Anthropic key and keep "Polish with Claude" on, the transcript text (not the audio) is sent to Anthropic's API once at the end to fix recognition mistakes and write a summary. These services process the data under their own terms and privacy policies, as your provider; Owl Eye does not send them anything else (no email, no Google token, no video). The transcript is saved as a Google Doc in your Owl Eye Drive folder, like your videos. Your browser asks you to allow each service's address before anything is sent to it.</li>
+<li>No analytics, no tracking, no ads. Apart from Google Drive, and the transcription services above only when you turn transcription on, there are no third parties. The developer has no server and cannot see your videos, transcripts, keys, your email or your token.</li>
 </ul>
 <h2>Google API Services User Data Policy</h2>
 <p>Owl Eye's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Owl Eye asks only for the <code>drive.file</code> scope (access to files the extension itself creates), plus <code>openid</code> and <code>email</code> to show which account is signed in. Google user data is not transferred to anyone, not used for advertising, and not read by humans.</p>
@@ -52,10 +55,11 @@ footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-si
 <li><strong>Revoke access</strong> at any time at <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>.</li>
 <li><strong>Unshare</strong> a video or screenshot to remove "Anyone with the link" access.</li>
 <li><strong>Delete</strong> videos and screenshots in Google Drive like any other file.</li>
+<li><strong>Transcription:</strong> off unless you turn it on; delete an API key in Settings at any time, or remove the service's site access in the browser's extension details.</li>
 <li><strong>Uninstall</strong> the extension to remove all of its local data.</li>
 </ul>
 <h2>Retention</h2>
-<p>Videos stay in your Google Drive until you delete them. Local video data is kept only until it is uploaded or discarded. The access token lasts until it expires (about one hour), the browser closes, or you sign out. The email, folder id and recent list stay until you sign out or uninstall.</p>
+<p>Videos and transcripts stay in your Google Drive until you delete them. Audio sent for transcription is not kept by Owl Eye; how long each service keeps it is set by that service's policy. API keys stay in local storage until you delete them or uninstall. Local video data is kept only until it is uploaded or discarded. The access token lasts until it expires (about one hour), the browser closes, or you sign out. The email, folder id and recent list stay until you sign out or uninstall.</p>
 <h2>Children</h2>
 <p>Owl Eye is not aimed at children under 13 and does not knowingly collect data from them.</p>
 <h2>Changes</h2>
